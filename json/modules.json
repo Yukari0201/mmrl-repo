@@ -9,7 +9,7 @@
   "description": "Yukari0201's MMRL Repo",
   "metadata": {
     "version": 1,
-    "timestamp": 1797028518.682891
+    "timestamp": 1797079713.945264
   },
   "modules": [
     {
@@ -338,14 +338,14 @@
     {
       "id": "fas_rs",
       "name": "fas-rs",
-      "version": "v4.9.1",
-      "versionCode": 409001,
+      "version": "v4.9.2",
+      "versionCode": 409002,
       "author": "shadow3",
       "description": "Frame aware scheduling for android. Requires kernel ebpf support.",
       "verified": true,
       "added": 0,
-      "timestamp": 1760093529.0,
-      "size": 1968964,
+      "timestamp": 1797065156.0,
+      "size": 1955704,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.RESETPROP",
@@ -379,6 +379,14 @@
           "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/fas_rs/v4.9.1_409001.zip",
           "changelog": "https://yukari0201.github.io/mmrl-repo/modules/fas_rs/v4.9.1_409001.md",
           "size": 1968964
+        },
+        {
+          "timestamp": 1797065156.0,
+          "version": "v4.9.2",
+          "versionCode": 409002,
+          "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/fas_rs/v4.9.2_409002.zip",
+          "changelog": "https://yukari0201.github.io/mmrl-repo/modules/fas_rs/v4.9.2_409002.md",
+          "size": 1955704
         }
       ]
     },
@@ -973,14 +981,14 @@
     {
       "id": "zygisk-sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (597-0a9f053-release)",
-      "versionCode": 597,
+      "version": "v13.5.4.3 (602-f394819-release)",
+      "versionCode": 602,
       "author": "Sui Contributors",
       "description": "Fork by XiaoTong.\\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
       "verified": true,
       "added": 0,
-      "timestamp": 1796004880.0,
-      "size": 1608662,
+      "timestamp": 1797071893.0,
+      "size": 1608136,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -1002,14 +1010,6 @@
         "build_metadata": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1795263467.0,
-          "version": "v13.5.4.3 (587-f7dd660-release)",
-          "versionCode": 587,
-          "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_587-f7dd660-release.zip",
-          "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_587-f7dd660-release.md",
-          "size": 1505875
-        },
         {
           "timestamp": 1795422867.0,
           "version": "v13.5.4.3 (589-cb157fa-release)",
@@ -1049,6 +1049,14 @@
           "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_597-0a9f053-release.zip",
           "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_597-0a9f053-release.md",
           "size": 1608662
+        },
+        {
+          "timestamp": 1797071893.0,
+          "version": "v13.5.4.3 (602-f394819-release)",
+          "versionCode": 602,
+          "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_602-f394819-release.zip",
+          "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_602-f394819-release.md",
+          "size": 1608136
         }
       ]
     },

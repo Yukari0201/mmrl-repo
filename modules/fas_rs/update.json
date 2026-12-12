@@ -17,6 +17,14 @@
       "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/fas_rs/v4.9.1_409001.zip",
       "changelog": "https://yukari0201.github.io/mmrl-repo/modules/fas_rs/v4.9.1_409001.md",
       "size": 1968964
+    },
+    {
+      "timestamp": 1797065156.0,
+      "version": "v4.9.2",
+      "versionCode": 409002,
+      "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/fas_rs/v4.9.2_409002.zip",
+      "changelog": "https://yukari0201.github.io/mmrl-repo/modules/fas_rs/v4.9.2_409002.md",
+      "size": 1955704
     }
   ]
 }
