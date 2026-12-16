@@ -9,7 +9,7 @@
   "description": "Yukari0201's MMRL Repo",
   "metadata": {
     "version": 1,
-    "timestamp": 1797408814.939452
+    "timestamp": 1797453060.884769
   },
   "modules": [
     {
@@ -981,14 +981,14 @@
     {
       "id": "zygisk-sui",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (607-d550a7b-release)",
-      "versionCode": 607,
+      "version": "v13.5.4.3 (608-17b6f49-release)",
+      "versionCode": 608,
       "author": "Sui Contributors",
       "description": "Fork by XiaoTong.\\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
       "verified": true,
       "added": 0,
-      "timestamp": 1797209004.0,
-      "size": 1632526,
+      "timestamp": 1797441081.0,
+      "size": 1632531,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -1010,14 +1010,6 @@
         "build_metadata": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/track.yaml"
       },
       "versions": [
-        {
-          "timestamp": 1795757880.0,
-          "version": "v13.5.4.3 (595-9857c07-release)",
-          "versionCode": 595,
-          "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_595-9857c07-release.zip",
-          "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_595-9857c07-release.md",
-          "size": 1608246
-        },
         {
           "timestamp": 1795954096.0,
           "version": "v13.5.4.3 (596-dfbb97c-release)",
@@ -1057,6 +1049,14 @@
           "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_607-d550a7b-release.zip",
           "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_607-d550a7b-release.md",
           "size": 1632526
+        },
+        {
+          "timestamp": 1797441081.0,
+          "version": "v13.5.4.3 (608-17b6f49-release)",
+          "versionCode": 608,
+          "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_608-17b6f49-release.zip",
+          "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_608-17b6f49-release.md",
+          "size": 1632531
         }
       ]
     },
