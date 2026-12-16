@@ -3,14 +3,6 @@
   "timestamp": 1752336725.0,
   "versions": [
     {
-      "timestamp": 1774675917.0,
-      "version": "v4.5-inject-s",
-      "versionCode": 45,
-      "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/playintegrityfix/v4.5-inject-s_45.zip",
-      "changelog": "https://yukari0201.github.io/mmrl-repo/modules/playintegrityfix/v4.5-inject-s_45.md",
-      "size": 592915
-    },
-    {
       "timestamp": 1782033373.0,
       "version": "v4.6-inject-s",
       "versionCode": 46,
@@ -49,6 +41,14 @@
       "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/playintegrityfix/v4.9-inject-s_490.zip",
       "changelog": "https://yukari0201.github.io/mmrl-repo/modules/playintegrityfix/v4.9-inject-s_490.md",
       "size": 692511
+    },
+    {
+      "timestamp": 1797400650.0,
+      "version": "v4.10-inject-s",
+      "versionCode": 4100,
+      "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/playintegrityfix/v4.10-inject-s_4100.zip",
+      "changelog": "https://yukari0201.github.io/mmrl-repo/modules/playintegrityfix/v4.10-inject-s_4100.md",
+      "size": 700760
     }
   ]
 }
