@@ -3,14 +3,6 @@
   "timestamp": 1695131134.0,
   "versions": [
     {
-      "timestamp": 1797209004.0,
-      "version": "v13.5.4.3 (607-d550a7b-release)",
-      "versionCode": 607,
-      "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_607-d550a7b-release.zip",
-      "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_607-d550a7b-release.md",
-      "size": 1632526
-    },
-    {
       "timestamp": 1797441081.0,
       "version": "v13.5.4.3 (608-17b6f49-release)",
       "versionCode": 608,
@@ -49,6 +41,14 @@
       "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_619-51e13db-release.zip",
       "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_619-51e13db-release.md",
       "size": 1706887
+    },
+    {
+      "timestamp": 1798165679.0,
+      "version": "v13.5.4.3 (620-7e28ed4-release)",
+      "versionCode": 620,
+      "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_620-7e28ed4-release.zip",
+      "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk-sui/v13.5.4.3_620-7e28ed4-release.md",
+      "size": 1712683
     }
   ]
 }
